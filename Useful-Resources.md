@@ -17,3 +17,8 @@
 * [CG Bookcase](https://www.cgbookcase.com/textures/) also has an excellent library of PBR textures.
 * [textures.com](https://www.textures.com/) has low resolution free versions and high resolution paid versions of textures. Fortunately for us, the low resolution textures usually work just fine because LS limits texture resolution to 2048x2048 anyway. Generally these seem to be just image textures and lack all the various files for a PBR texture.
 * [CC0 Textures](https://cc0textures.com/) is yet another excellent source of free PBR textures.
+
+## Images
+* [Pixabay](https://pixabay.com/) is the place to go for image assets. They have a large library of images in different sizes, and you can filter by photos, illustrations, vector graphics, or video. The illustrations/vector graphics are super handy when you need to create an icon for your lens.
+* [Unsplash](https://unsplash.com/) is another source for free stock photos.
+* [Giphy](https://giphy.com/) is great for gifs. Be sure to search in stickers rather than gifs if you want something with a transparent background.
