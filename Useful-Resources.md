@@ -5,6 +5,15 @@
 # 3D Creation
 * [Blender](https://www.blender.org) is a pretty powerful piece of software. It has historically been sort of an outsider, but now it is being routinely used for TV shows, movies, and video games. If you are just getting started, the [donut tutorial](https://www.youtube.com/watch?v=TPrnSACiTJ4) is a must watch.
 
+# 2D Creation
+## Vector Graphics
+* [Inkscape](https://inkscape.org/) is pretty powerful, but sometimes tedious to use. However, there is a super great YouTube channel called [Logos by Nick](https://www.youtube.com/channel/UCEQXp_fcqwPcqrzNtWJ1w9w/featured) with tons of helpful tutorials for learning Inkscape.
+* [Affinity Designer](https://affinity.serif.com/en-us/designer/) is paid software, but it is pretty affordable and subscription free.
+
+## Raster Graphics
+* [GIMP](https://www.gimp.org/) has been around for a while and lots of active development is going on.
+* [Affinity Photo](https://affinity.serif.com/en-us/photo/) is paid software with a one-time payment.
+
 # Assets
 ## 3D Models
 * [TurboSquid](https://www.turbosquid.com/) is a huge repository of 3D models, both free and paid.
