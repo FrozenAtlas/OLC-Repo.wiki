@@ -4,6 +4,7 @@
 
 # 3D Creation
 * [Blender](https://www.blender.org) is a pretty powerful piece of software. It has historically been sort of an outsider, but now it is being routinely used for TV shows, movies, and video games. If you are just getting started, the [donut tutorial](https://www.youtube.com/watch?v=TPrnSACiTJ4) is a must watch.
+* [Mixamo](https://www.mixamo.com/) requires an account to use, but it is free. Mixamo lets you upload a 3D character and then all you have to do is define a few points, choose an animation, and you are good to go!
 
 # 2D Creation
 ## Vector Graphics
