@@ -4,3 +4,16 @@
 
 # 3D Creation
 * [Blender](https://www.blender.org) is a pretty powerful piece of software. It has historically been sort of an outsider, but now it is being routinely used for TV shows, movies, and video games. If you are just getting started, the [donut tutorial](https://www.youtube.com/watch?v=TPrnSACiTJ4) is a must watch.
+
+# Assets
+## 3D Models
+* [TurboSquid](https://www.turbosquid.com/) is a huge repository of 3D models, both free and paid.
+* [Free3D](https://free3d.com/) is not as big as TurboSquid, but it still has plenty of models to choose from.
+* [Blend Swap](https://www.blendswap.com/) is obviously geared towards Blender, but it has the handy option of filtering by CC0 licensed models which require no attribution. Not a huge selection, but there are some gems (this is where the twerking alien model came from).
+* [Sketchfab](https://sketchfab.com/) also has a mix of free and paid models.
+
+## Textures
+* [Texture Haven](https://texturehaven.com/textures/) is a newer library of free to use textures. All the different files are included for realistic looking textures.
+* [CG Bookcase](https://www.cgbookcase.com/textures/) also has an excellent library of PBR textures.
+* [textures.com](https://www.textures.com/) has low resolution free versions and high resolution paid versions of textures. Fortunately for us, the low resolution textures usually work just fine because LS limits texture resolution to 2048x2048 anyway. Generally these seem to be just image textures and lack all the various files for a PBR texture.
+* [CC0 Textures](https://cc0textures.com/) is yet another excellent source of free PBR textures.
