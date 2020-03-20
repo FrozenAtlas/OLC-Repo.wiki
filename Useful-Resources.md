@@ -32,3 +32,6 @@
 * [Pixabay](https://pixabay.com/) is the place to go for image assets. They have a large library of images in different sizes, and you can filter by photos, illustrations, vector graphics, or video. The illustrations/vector graphics are super handy when you need to create an icon for your lens.
 * [Unsplash](https://unsplash.com/) is another source for free stock photos.
 * [Giphy](https://giphy.com/) is great for gifs. Be sure to search in stickers rather than gifs if you want something with a transparent background.
+
+## Music
+* [Free Music Archive](https://freemusicarchive.org/) is a good resource of creative commons licensed music. Be sure to check for any additional restrictions on each track depending on your use case.
