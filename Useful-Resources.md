@@ -16,6 +16,9 @@
 * [Affinity Photo](https://affinity.serif.com/en-us/photo/) is paid software with a one-time payment.
 
 # Assets
+
+> Always be sure to check the license of whatever asset you are using.
+
 ## 3D Models
 * [TurboSquid](https://www.turbosquid.com/) is a huge repository of 3D models, both free and paid.
 * [Free3D](https://free3d.com/) is not as big as TurboSquid, but it still has plenty of models to choose from.
@@ -35,3 +38,7 @@
 
 ## Music
 * [Free Music Archive](https://freemusicarchive.org/) is a good resource of creative commons licensed music. Be sure to check for any additional restrictions on each track depending on your use case.
+
+## Fonts
+* [Google Fonts](https://fonts.google.com/) has a nice selection of fonts. It is easy to browse and preview fonts.
+* [Font Squirrel](https://www.fontsquirrel.com/) has a lot of choices with quite a few filters you can use to narrow down the style you are after.
